@@ -220,7 +220,6 @@ Na busca individual cada despesa traz seu próprio `id` e o `usuarioId` do dono.
   "saldoAtualizado": 1269.10
 }
 ```
-
 `saldoAtualizado = saldo − soma das despesas`
 
 **Deletar usuário** — `DELETE /usuarios/1`
